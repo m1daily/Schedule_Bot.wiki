@@ -1,3 +1,2 @@
-**# Schedule_Bot*
-![0318](https://user-images.githubusercontent.com/89836078/177455812-b6880f0e-57bb-4c1c-a1fa-fa84089c5f16.png)
-*
+Googleスプレッドシート上にある時間割が更新されたらTwitterとLINEにその時間割を投稿するBotです。
+たまに真っ白な時間割が投稿される場合もありますが、その10分後にはちゃんとした時間割が投稿されるのでご安心を。 LINEで通知を受け取りたい場合は@M1_SchedulesのDMへどうぞ。
