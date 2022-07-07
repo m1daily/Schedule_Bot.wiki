@@ -2,5 +2,5 @@
 * [コードの解説](https://github.com/Geusen/Schedule_Bot/wiki/コードの解説)
   * [0.各ファイルの役割](https://github.com/Geusen/Schedule_Bot/wiki/0.各ファイルの役割)
   * [1.下準備①_モジュールのインポート](https://github.com/Geusen/Schedule_Bot/wiki/1.下準備①_モジュールのインポート)
-  * [2.](https://github.com/Geusen/Schedule_Bot/wiki/2.)
+  * [2.下準備②_時間取得&各サービス使用準備](https://github.com/Geusen/Schedule_Bot/wiki/2.下準備②_時間取得&各サービス使用準備)
   * []()
