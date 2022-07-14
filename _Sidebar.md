@@ -3,4 +3,5 @@
   * [＠.各ファイルの役割](https://github.com/Geusen/Schedule_Bot/wiki/＠.各ファイルの役割)
   * [Ⅰ.Ⅰ.下準備①_モジュールのインポート(1行目～18行目)](https://github.com/Geusen/Schedule_Bot/wiki/Ⅰ.下準備①_モジュールのインポート(1行目～18行目))
   * [Ⅱ.下準備②_時間取得&各サービス使用準備(20行目～84行目)](https://github.com/Geusen/Schedule_Bot/wiki/Ⅱ.下準備②_時間取得&各サービス使用準備(20行目～84行目))
-  * []()
+  * [Ⅲ.Googleスプレッドシート上の時間割をスクリーンショット(86行目～113行目)](https://github.com/Geusen/Schedule_Bot/wiki/Ⅲ.Googleスプレッドシート上の時間割をスクリーンショット(86行目～113行目))
+  * [](https://github.com/Geusen/Schedule_Bot/wiki/)
