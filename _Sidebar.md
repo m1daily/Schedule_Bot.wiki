@@ -6,4 +6,4 @@
   * [Ⅲ.Googleスプレッドシート上の時間割をスクリーンショット(86行目～113行目)](https://github.com/Geusen/Schedule_Bot/wiki/Ⅲ.Googleスプレッドシート上の時間割をスクリーンショット(86行目～113行目))
   * [Ⅳ.現在の時間割をブラックリストの画像と比較(115行目～130行目)](https://github.com/Geusen/Schedule_Bot/wiki/Ⅳ.現在の時間割をブラックリストの画像と比較(115行目～130行目))
   * [Ⅴ.現在の時間割と旧時間割を比較(132行目～141行目)](https://github.com/Geusen/Schedule_Bot/wiki/Ⅴ.現在の時間割と旧時間割を比較(132行目～141行目))
-  * [](https://github.com/Geusen/Schedule_Bot/wiki/)
+  * [Ⅵ.時間割投稿or終了(143行目～185行目)](https://github.com/Geusen/Schedule_Bot/wiki/Ⅵ.時間割投稿or終了(143行目～185行目))
