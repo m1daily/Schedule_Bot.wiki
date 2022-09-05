@@ -1,1 +1,1 @@
-### 質問等は[@M1_Schedules](https://twitter.com/M1_Schedules)まで
+### 質問等は[@mito1daily](https://twitter.com/mito1daily)または[@M1_Schedules](https://twitter.com/M1_Schedules)まで
