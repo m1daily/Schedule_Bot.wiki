@@ -1,1 +1,1 @@
-### 質問等は[**_@mito1daily_**](https://twitter.com/mito1daily)または[**_@M1_Schedules_**](https://twitter.com/M1_Schedules)まで
+### 質問等は[Discussions](https://github.com/m1daily/Schedule_Bot/discussions)へ
