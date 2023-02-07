@@ -3,13 +3,13 @@
 更新日: 23/02/07
 Discussions、issue、PullRequestを利用する場合は、次のガイドラインに従ってください。
 
-- [1.Discussionsについて](1Discussionsについて)
-	- [各カテゴリの説明](各カテゴリの説明)
-- [2.Issueについて](2Issueについて)
-	- [注意点 (Issue)](注意点 (Issue))
-- [3.PullRequestについて](3PullRequestについて)
-	- [注意点 (PR)](注意点 (PR))
-- [4.Teamについて](4Teamについて)
+- [1.Discussionsについて](#1Discussionsについて)
+	- [各カテゴリの説明](#各カテゴリの説明)
+- [2.Issueについて](#2Issueについて)
+	- [注意点 (Issue)](#注意点-issue)
+- [3.PullRequestについて](#3PullRequestについて)
+	- [注意点 (PR)](#注意点-pr)
+- [4.Teamについて](#4Teamについて)
 
 ***
 
