@@ -1,5 +1,5 @@
 * [Home](https://github.com/m1daily/Schedule_Bot/wiki)
-* [貢献](https://github.com/m1daily/Schedule_Bot/wiki/Contributing)
+* [貢献](https://github.com/m1daily/Schedule_Bot/wiki/contributing)
 * [よくある質問](https://github.com/m1daily/Schedule_Bot/wiki/Q&A)
 
 ## コードの解説
