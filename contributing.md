@@ -3,12 +3,17 @@
 更新日: 23/02/07
 Discussions、issue、PullRequestを利用する場合は、次のガイドラインに従ってください。
 
-- [1.Discussionsについて]()
-- []()
+- [1.Discussionsについて](1Discussionsについて)
+	- [各カテゴリの説明](各カテゴリの説明)
+- [2.Issueについて](2Issueについて)
+	- [注意点 (Issue)](注意点 (Issue))
+- [3.PullRequestについて](3PullRequestについて)
+	- [注意点 (PR)](注意点 (PR))
+- [4.Teamについて](4Teamについて)
 
 ***
 
-# 1.Discussionsについて
+## 1.Discussionsについて
 
 「Issueで報告するほどの話題ではない」といったような場合の為にDiscussionsを用意しました。
 
@@ -33,13 +38,13 @@ Discussions、issue、PullRequestを利用する場合は、次のガイドラ�
 
 ***
 
-# 2.Issueについて
+## 2.Issueについて
 
 時間割Botに関する改善案やバグを報告したい場合はIssueからお願いします。
 
-### 注意点
+### 注意点 (Issue)
 - Issue作成前
-	- Issueの重複を避ける為に[よくある質問](https://github.com/m1daily/Schedule_Bot/)を読んでください。
+	- Issueの重複を避ける為に[よくある質問](https://github.com/m1daily/Schedule_Bot/wiki/Q&A)を読んでください。
 	- Issueで検索をして既に似たようなIssueが立てられていないことを確認してください。
 - Issue作成時
 	- 適切なテンプレートを選択してください。
@@ -50,7 +55,7 @@ Discussions、issue、PullRequestを利用する場合は、次のガイドラ�
 
 機能追加などをした場合はPullRequest(以下PR)へお願いします。
 
-### 注意点
+### 注意点 (PR)
 - Issueを作成せずに新機能追加やバグ修正をし、PRするのはやめてください。
 - コミットメッセージは分かりやすく書いてください。
 
