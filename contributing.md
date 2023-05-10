@@ -1,6 +1,7 @@
+更新日: 23/02/07
+
 # 貢献のガイドライン
 
-更新日: 23/02/07
 Discussions、issue、PullRequestを利用する場合は、次のガイドラインに従ってください。
 
 - [1.Discussionsについて](#1Discussionsについて)
